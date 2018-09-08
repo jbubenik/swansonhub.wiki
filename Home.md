@@ -5,7 +5,7 @@
 ### 2. [R Cheat Sheet](https://github.com/jbubenik/swansonhub/wiki/2.-R-Cheat-Sheet)
 ### 3. [Python Cheat Sheet](https://github.com/jbubenik/swansonhub/wiki/3.-Python-Cheat-Sheet)
 ### 4. [Statistics Overview](https://github.com/jbubenik/swansonhub/wiki/4.-Statistics-Overview)
-4.1. [Too long, didn't read: Most important statistical concepts]()
+4.1. [Too long, didn't read: Most important statistical concepts](https://github.com/jbubenik/swansonhub/wiki/4.-Statistics-Overview#41-too-long-didnt-read-most-important-statistical-concepts)
 ### 5. RNA Sequencing Overview
 ### 6. Accessing Public Omic Databases\7. Using Lab-Made Scripts
 ### 8. HiPerGator Basics
