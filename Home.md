@@ -3,7 +3,7 @@
 1.2. [Omic sample labeling practices](https://github.com/jbubenik/swansonhub/wiki/1.-Omic-Record-Keeping-and-Sample-Labeling#12-omic-sample-labeling-practices) <br />
 1.3. [Omic record keeping practices](https://github.com/jbubenik/swansonhub/wiki/1.-Omic-Record-Keeping-and-Sample-Labeling#13-omic-record-keeping-practices)
 ### 2. [R Cheat Sheet](https://github.com/jbubenik/swansonhub/wiki/2.-R-Cheat-Sheet)
-### 3. Python Cheat Sheet
+### 3. [Python Cheat Sheet](https://github.com/jbubenik/swansonhub/wiki/3.-Python-Cheat-Sheet)
 ### 4. [Statistics Overview](https://github.com/jbubenik/swansonhub/wiki/4.-Statistics-Overview)
 4.1. [Too long, didn't read: Most important statistical concepts]()
 ### 5. RNA Sequencing Overview
