@@ -1,14 +1,3 @@
-# Table of Contents:
-1. Omic Record Keeping and Sample Labeling
-2. R Cheat Sheet
-3. Python Cheat Sheet
-4. Statistics Overview
-6. RNA Sequencing Overview
-7. Accessing Public Omic Databases
-8. Using Lab-Made Scripts 
-9. HiPerGator Basics
-
-***
 # 1. Omic Record Keeping and Sample Labeling
 
 ### 1.1. Why is this so important?
@@ -18,24 +7,4 @@ As any other lab working with large omic datasets, we generate a lot of data. Th
 TBD
 
 ### 1.3. Omic Record Keeping Practices
-
-***
-# 2. R Cheat Sheet
-
-***
-# 3. Python Cheat Sheet
-
-***
-# 4. Statistics Overview
-
-***
-# 6. RNA Sequencing Overview
-
-***
-# 7. Accessing Public Omic Databases
-
-***
-# 8. Using Lab-Made Scripts 
-
-***
-# 9. HiPerGator Basics
+TBD
