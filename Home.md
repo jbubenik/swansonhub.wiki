@@ -1,4 +1,4 @@
-1. Omic Record Keeping and Sample Labeling
+1. [Omic Record Keeping and Sample Labeling](https://github.com/jbubenik/swansonhub/wiki/1.-Omic-Record-Keeping-and-Sample-Labeling#1-omic-record-keeping-and-sample-labeling)
 2. R Cheat Sheet
 3. Python Cheat Sheet
 4. Statistics Overview
